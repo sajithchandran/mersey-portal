@@ -23,7 +23,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 pb-20">
+      <section className="relative min-h-[90vh] flex items-center pt-20 pb-24 overflow-hidden">
         {/* Background Glows */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-merseyBlue/20 rounded-full blur-[120px] pointer-events-none" />
         <div className="absolute top-10 right-10 w-[300px] h-[300px] bg-starGold/10 rounded-full blur-[80px] pointer-events-none" />
@@ -90,9 +90,9 @@ export default function HomePage() {
                   </div>
 
                   {/* Floating 20% Off Badge */}
-                  <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-starGold rounded-full flex flex-col items-center justify-center shadow-[0_0_40px_rgba(251,191,36,0.4)] border-4 border-black rotate-12 z-20 animate-bounce">
-                    <span className="text-black font-black text-4xl">20%</span>
-                    <span className="text-black font-bold text-xl uppercase -mt-1">OFF</span>
+                  <div className="absolute -bottom-8 right-0 sm:-right-8 w-32 h-32 sm:w-40 sm:h-40 bg-starGold rounded-full flex flex-col items-center justify-center shadow-[0_0_40px_rgba(251,191,36,0.4)] border-4 border-black rotate-12 z-20 animate-bounce">
+                    <span className="text-black font-black text-3xl sm:text-4xl">20%</span>
+                    <span className="text-black font-bold text-lg sm:text-xl uppercase -mt-1">OFF</span>
                   </div>
                 </div>
               </div>
@@ -202,7 +202,7 @@ export default function HomePage() {
       <section className="py-24">
         <Container>
           <Reveal>
-            <div className="rounded-[3rem] bg-gradient-to-br from-merseyBlue to-blue-900 p-12 lg:p-20 text-center relative shadow-2xl">
+            <div className="rounded-[3rem] bg-gradient-to-br from-merseyBlue to-blue-900 p-8 lg:p-20 text-center relative overflow-hidden shadow-2xl">
               <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20" />
               <div className="relative z-10 max-w-3xl mx-auto">
                 <h2 className="font-display text-5xl sm:text-7xl text-white leading-none mb-8">
