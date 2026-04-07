@@ -9,16 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        merseyBlue: "#2563eb",
+        merseyBlue: "#1e4bb5", // More sophisticated deeper blue
         merseyBlueGlow: "#3b82f6",
-        starGold: "#fbbf24",
-        deepInk: "#0a0a0a",
+        starGold: "#d4af37", // Actual Metallic Gold
+        deepInk: "#02040a", // Deeper, slightly blue-tinted black
         ink: "#ffffff",
-        canvas: "#0a0a0a",
-        line: "rgba(255, 255, 255, 0.1)",
-        accent: "#2563eb",
-        accentSoft: "rgba(37, 99, 235, 0.1)",
-        gold: "#fbbf24",
+        canvas: "#02040a",
+        line: "rgba(255, 255, 255, 0.08)",
+        accent: "#1e4bb5",
+        accentSoft: "rgba(30, 75, 181, 0.1)",
+        gold: "#d4af37",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

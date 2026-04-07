@@ -12,9 +12,10 @@ html {
 
 body {
   min-height: 100vh;
-  background: 
-    radial-gradient(circle at top, rgba(37, 99, 235, 0.1), transparent 50%),
-    #050505;
+  background:
+    radial-gradient(circle at 50% -20%, rgba(30, 75, 181, 0.15), transparent 70%),
+    radial-gradient(circle at bottom right, rgba(212, 175, 55, 0.05), transparent 40%),
+    #02040a;
   color: #ffffff;
   font-family: var(--font-sans), sans-serif;
   text-rendering: optimizeLegibility;
@@ -41,14 +42,11 @@ button {
 .noise::before {
   content: "";
   pointer-events: none;
-  position: absolute;
+  position: fixed;
   inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)),
-    radial-gradient(rgba(27, 39, 51, 0.04) 0.7px, transparent 0.7px);
-  background-size: auto, 18px 18px;
-  opacity: 0.2;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
+  background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.03;
+  z-index: 999;
 }
 
 .prose-legal p {

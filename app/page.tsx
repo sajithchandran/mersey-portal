@@ -77,11 +77,11 @@ export default function HomePage() {
               <div className="relative">
                 <div className="relative aspect-square w-full max-w-[500px] mx-auto group">
                   {/* Logo Container with rotating glow */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-merseyBlue/40 via-starGold/20 to-transparent rounded-full animate-pulse opacity-50 blur-2xl" />
-                  <div className="relative z-10 rounded-full border-4 border-merseyBlue/30 p-2 bg-black/40 backdrop-blur-xl shadow-2xl overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-merseyBlue/50 via-starGold/30 to-transparent rounded-full animate-pulse opacity-40 blur-3xl" />
+                  <div className="relative z-10 rounded-full border border-white/10 p-2 bg-white/[0.03] backdrop-blur-2xl shadow-[0_32px_120px_rgba(0,0,0,0.6)] overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-700">
                     <Image
-                      src="/mersey-logo.png"
-                      alt="Mersey Clean Mascot Logo"
+                      src="/mersey-logo-house.png"
+                      alt="Mersey Clean Logo"
                       width={600}
                       height={600}
                       priority
@@ -90,9 +90,9 @@ export default function HomePage() {
                   </div>
 
                   {/* Floating 20% Off Badge */}
-                  <div className="absolute -bottom-8 right-0 sm:-right-8 w-32 h-32 sm:w-40 sm:h-40 bg-starGold rounded-full flex flex-col items-center justify-center shadow-[0_0_40px_rgba(251,191,36,0.4)] border-4 border-black rotate-12 z-20 animate-bounce">
-                    <span className="text-black font-black text-3xl sm:text-4xl">20%</span>
-                    <span className="text-black font-bold text-lg sm:text-xl uppercase -mt-1">OFF</span>
+                  <div className="absolute -bottom-8 right-0 sm:-right-8 w-32 h-32 sm:w-40 sm:h-40 bg-starGold/95 rounded-full flex flex-col items-center justify-center shadow-[0_0_50px_rgba(212,175,55,0.4)] border border-white/20 rotate-12 z-20 animate-bounce cursor-pointer hover:scale-110 transition-transform duration-500">
+                    <span className="text-black font-black text-3xl sm:text-4xl tracking-tighter">20%</span>
+                    <span className="text-black font-bold text-lg sm:text-xl uppercase -mt-2">OFF</span>
                   </div>
                 </div>
               </div>
@@ -115,10 +115,10 @@ export default function HomePage() {
               <div className="grid gap-4">
                 {servicePriceGuide.map((service, index) => (
                   <Reveal key={service} delay={index * 0.05}>
-                    <div className="group relative flex items-center justify-between p-6 rounded-2xl border border-white/5 bg-white/[0.02] hover:bg-white/[0.05] hover:border-merseyBlue/50 transition-all">
-                      <div className="flex items-center gap-4">
-                        <div className="h-2 w-2 rounded-full bg-merseyBlueGlow shadow-[0_0_8px_#3b82f6]" />
-                        <span className="text-xl sm:text-2xl font-medium text-white/90">{service.split(' £')[0]}</span>
+                    <div className="group relative flex items-center justify-between p-6 rounded-2xl border border-white/[0.03] bg-white/[0.01] hover:bg-white/[0.03] hover:border-merseyBlue/30 transition-all duration-500">
+                      <div className="flex items-center gap-5">
+                        <div className="h-2 w-2 rounded-full bg-merseyBlueGlow shadow-[0_0_12px_#3b82f6]" />
+                        <span className="text-xl sm:text-2xl font-medium text-white/90 group-hover:text-white transition-colors">{service.split(' £')[0]}</span>
                       </div>
                       <span className="font-display text-2xl sm:text-4xl text-starGold">£{service.split(' £')[1]}</span>
                     </div>

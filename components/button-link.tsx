@@ -23,11 +23,11 @@ export function ButtonLink({
       className={cn(
         "inline-flex items-center justify-center rounded-full border px-5 py-3 text-sm font-semibold tracking-[0.04em] transition duration-300",
         variant === "primary" &&
-          "border-accent bg-accent text-white shadow-soft hover:-translate-y-0.5 hover:bg-ink",
+        "border-merseyBlue bg-merseyBlue text-white shadow-[0_0_20px_rgba(30,75,181,0.3)] hover:-translate-y-0.5 hover:bg-merseyBlue/90 hover:shadow-[0_0_30px_rgba(30,75,181,0.5)]",
         variant === "secondary" &&
-          "border-line bg-white/80 text-ink hover:-translate-y-0.5 hover:border-accent hover:text-accent",
+        "border-white/10 bg-white/5 text-white backdrop-blur-sm hover:-translate-y-0.5 hover:border-starGold hover:text-starGold hover:bg-starGold/5",
         variant === "ghost" &&
-          "border-transparent bg-transparent px-0 text-accent hover:text-ink",
+        "border-transparent bg-transparent px-0 text-merseyBlueGlow hover:text-white",
         className,
       )}
       href={href}

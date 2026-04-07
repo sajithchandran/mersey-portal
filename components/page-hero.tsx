@@ -16,7 +16,7 @@ export function PageHero({ eyebrow, title, description, aside, className }: Page
   return (
     <section className={cn("pt-32", className)}>
       <Container>
-        <div className="grid gap-10 rounded-[2rem] border border-white/10 bg-white/[0.03] p-8 shadow-2xl backdrop-blur-md md:grid-cols-[minmax(0,1fr)_320px] md:p-12">
+        <div className="grid gap-10 rounded-[2.5rem] border border-white/[0.05] bg-white/[0.02] p-8 shadow-[0_24px_80px_rgba(0,0,0,0.4)] backdrop-blur-sm md:grid-cols-[minmax(0,1fr)_320px] md:p-12">
           <Reveal>
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-accent">
