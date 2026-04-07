@@ -41,7 +41,9 @@ export const siteConfig = {
   incorporatedDate: "2 March 2026",
   region: "England and Wales",
   email: "",
-  phone: "",
+  phone: "07946584207",
+  whatsapp: "07946584207",
+  whatsappLink: "https://wa.me/447946584207",
   facebook:
     "https://www.facebook.com/people/Mercey-Clean-Services/61588134915773/?rdid=UkjSrR8jpzlIU43e&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18BmUrU6kU%2F%3Fref%3D1",
   location: "Liverpool, serving Merseyside and surrounding areas",
@@ -61,7 +63,7 @@ export const navigation: NavItem[] = [
 export const heroStats = [
   { label: "Current offer", value: "20% off" },
   { label: "Registered company", value: "UK Limited" },
-  { label: "Quote route", value: "Message us on Facebook" },
+  { label: "Quote route", value: "Message on WhatsApp" },
 ];
 
 export const services: ServiceItem[] = [
@@ -191,6 +193,11 @@ export const differentiators = [
 
 export const contactMethods = [
   {
+    label: "WhatsApp",
+    value: "07946584207",
+    href: siteConfig.whatsappLink,
+  },
+  {
     label: "Facebook",
     value: "Mersey Clean Services",
     href: siteConfig.facebook,
@@ -198,11 +205,6 @@ export const contactMethods = [
   {
     label: "Company number",
     value: siteConfig.companyNumber,
-    href: "/about",
-  },
-  {
-    label: "Incorporated",
-    value: siteConfig.incorporatedDate,
     href: "/about",
   },
 ];

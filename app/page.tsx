@@ -48,17 +48,19 @@ export default function HomePage() {
                 <div className="mt-10 flex flex-col sm:flex-row gap-5">
                   <ButtonLink
                     external
-                    href={siteConfig.facebook}
-                    className="h-14 px-8 text-lg bg-merseyBlue hover:bg-merseyBlue/90 shadow-[0_0_30px_rgba(37,99,235,0.4)] transition-all hover:scale-105"
+                    href={siteConfig.whatsappLink}
+                    className="h-14 px-8 text-lg bg-[#25D366] hover:bg-[#20ba5a] shadow-[0_0_30px_rgba(37,211,102,0.4)] transition-all hover:scale-105"
                   >
-                    Message on Facebook
+                    <MessageCircle className="mr-2 h-5 w-5" />
+                    Message on WhatsApp
                   </ButtonLink>
                   <ButtonLink
-                    href="#prices"
+                    external
+                    href={siteConfig.facebook}
                     variant="secondary"
                     className="h-14 px-8 text-lg border-white/20 hover:bg-white/5"
                   >
-                    View Price List
+                    Facebook Page
                   </ButtonLink>
                 </div>
 
@@ -78,14 +80,14 @@ export default function HomePage() {
                 <div className="relative aspect-square w-full max-w-[500px] mx-auto group">
                   {/* Logo Container with rotating glow */}
                   <div className="absolute inset-0 bg-gradient-to-tr from-merseyBlue/50 via-starGold/30 to-transparent rounded-full animate-pulse opacity-40 blur-3xl" />
-                  <div className="relative z-10 rounded-full border border-white/10 p-2 bg-white/[0.03] backdrop-blur-2xl shadow-[0_32px_120px_rgba(0,0,0,0.6)] overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-700">
+                  <div className="relative z-10 rounded-full border border-white/10 shadow-[0_32px_120px_rgba(0,0,0,0.6)] overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-700">
                     <Image
                       src="/mersey-logo-house.png"
                       alt="Mersey Clean Logo"
                       width={600}
                       height={600}
                       priority
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover rounded-full"
                     />
                   </div>
 
@@ -134,11 +136,11 @@ export default function HomePage() {
                 <div className="mt-6 flex justify-center">
                   <ButtonLink
                     external
-                    href={siteConfig.facebook}
-                    className="bg-white text-black hover:bg-white/90 px-8 py-4 "
+                    href={siteConfig.whatsappLink}
+                    className="bg-[#25D366] text-white hover:bg-[#20ba5a] px-8 py-4 shadow-[0_0_20px_rgba(37,211,102,0.3)]"
                   >
                     <MessageCircle className="mr-2 h-5 w-5" />
-                    Get Sofa Quote
+                    WhatsApp Sofa Quote
                   </ButtonLink>
                 </div>
               </div>
@@ -214,17 +216,12 @@ export default function HomePage() {
                 <div className="flex flex-col sm:flex-row justify-center gap-6">
                   <ButtonLink
                     external
-                    href={siteConfig.facebook}
-                    className="h-16 px-10 text-xl bg-white text-black hover:bg-white/90"
+                    href={siteConfig.whatsappLink}
+                    className="h-16 px-10 text-xl bg-[#25D366] text-white hover:bg-[#20ba5a]"
                   >
-                    Book Now on Facebook
+                    <MessageCircle className="mr-2 h-6 w-6" />
+                    Book on WhatsApp
                   </ButtonLink>
-                  <Link
-                    href="/about"
-                    className="h-16 px-10 text-xl flex items-center justify-center text-white font-semibold hover:underline"
-                  >
-                    About the Company <ArrowRight className="ml-2 h-5 w-5" />
-                  </Link>
                 </div>
               </div>
             </div>

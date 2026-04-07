@@ -10,7 +10,7 @@ import { contactMethods, siteConfig } from "@/content/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Mersey Clean Services directly through Facebook and view company registration details. No backend form submission.",
+    "Contact Mersey Clean Services directly through WhatsApp and Facebook. No backend form submission.",
 };
 
 export default function ContactPage() {
@@ -32,8 +32,8 @@ export default function ContactPage() {
                     key={method.label}
                     className="block rounded-[1.7rem] border border-white/10 bg-white/[0.03] p-6 shadow-2xl transition hover:-translate-y-0.5 hover:border-merseyBlue"
                     href={method.href}
-                    rel={method.label === "Facebook" ? "noopener noreferrer" : undefined}
-                    target={method.label === "Facebook" ? "_blank" : undefined}
+                    rel={method.label === "Facebook" || method.label === "WhatsApp" ? "noopener noreferrer" : undefined}
+                    target={method.label === "Facebook" || method.label === "WhatsApp" ? "_blank" : undefined}
                   >
                     <p className="text-xs font-semibold uppercase tracking-[0.28em] text-merseyBlueGlow">
                       {method.label}
